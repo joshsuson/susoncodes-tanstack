@@ -1,0 +1,5 @@
+@import 'tailwindcss';
+
+#app {
+  @apply h-screen overscroll-none overflow-auto antialiased;
+}
